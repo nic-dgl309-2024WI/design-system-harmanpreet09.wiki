@@ -3,3 +3,4 @@
 * Provide valuable and informative content on the website to educate customers about plant care, gardening tips, and the benefits of different trees and shrubs.
 *  Explore partnerships with local businesses, landscapers, or gardening organizations to expand the reach and offer complementary services.
 * Actively encourage and showcase customer reviews and testimonials on the website.
+* Integrate social media platforms seamlessly with the website to maximize exposure and engagement.
