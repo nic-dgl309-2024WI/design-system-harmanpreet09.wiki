@@ -56,51 +56,77 @@ Prefers easy navigation for quick access to educational content.
 Header
 
 Brand Logo
+
 Navigation Menu
 
 Home
+
 Product List
+
 Blog
+
 Testimonials
+
 About Us
+
 Contact Us
+
 Search Products
 
 Footer
+
 Contact Information
+
 Quick Links
+
 Privacy Policy
+
 Social Media Icons
+
 Sign in to News Letter
 
 
 ### Home Page
 
 Striking Hero Image with a Warm Welcome Message
+
 Showcasing Featured Products
+
 Brief Overview of Our Story (About Us)
+
 Latest Blog Highlights
+ 
 Customer Testimonials
- Call-to-Action (CTA)
+ 
+Call-to-Action (CTA)
 
 ### Product Page
 
 Engaging Product Images
+
 In-depth Product Description
+
 Customer Reviews Section
+
 Displaying Related Products
 
 ### Blog Page
 
 Blog Posts
+
 Highlighting Most Popular Posts
+
 Call-to-Action to Subscribe to Our Blog
 
 ### Contact Page
 
+
 Easy-to-use Contact Form
+
 Map with Our Location
+
 Detailed Contact Information (Phone, Email)
+
 Operating Hours Information
 
 
