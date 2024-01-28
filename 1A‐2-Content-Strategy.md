@@ -36,6 +36,8 @@ Prefers easy navigation for quick access to educational content.
 
 ## Need Statement
 
-1.Grace, the event planner, needs a way to easily find and buy visually appealing plant arrangements for gifts. So that she can provide the service to client  with clear product descriptions, attractive packaging, and the benefit of seasonal promotions or bulk discounts.
+1. Grace, the event planner, needs a way to easily find and buy visually appealing plant arrangements for gifts. So that she can provide the service to client  with clear product descriptions, attractive packaging, and the benefit of seasonal promotions or bulk discounts.
 
-2.Danielle, the freelance graphic designer and DIY landscaper, needs an easy way to find and buy a variety of plants and landscaping tools online. So that This ensures smooth execution of her landscaping projects with diverse product options and helpful project resources.
+2. Danielle, the freelance graphic designer and DIY landscaper, needs an easy way to find and buy a variety of plants and landscaping tools online. So that This ensures smooth execution of her landscaping projects with diverse product options and helpful project resources.
+
+3. Noah, the elementary school teacher, needs a way to quickly access kid-friendly gardening tips and plant care guides on a user-friendly website.so that he can seamlessly integrate educational content into classroom learning, fostering children's interest in nature and gardening with convenient resources.
