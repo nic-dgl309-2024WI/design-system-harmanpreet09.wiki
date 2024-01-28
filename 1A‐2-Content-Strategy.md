@@ -10,3 +10,7 @@
 ### Username 
 Gift Shopper - Grace
 Event planner
+Behaviors and Goals:-Shops for plants as gifts for special occasions.
+Looks for visually appealing and gift-ready plant arrangements.
+Values a website with clear product descriptions and gift packaging options.
+Prefers seasonal promotions or discounts for bulk gift purchases.
