@@ -34,4 +34,5 @@ Seeks educational resources for teaching children about nature.
 Values a website with kid-friendly gardening tips and plant care guides.
 Prefers easy navigation for quick access to educational content.
 
+## Need Statement
 
