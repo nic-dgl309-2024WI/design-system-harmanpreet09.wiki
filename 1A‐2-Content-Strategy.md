@@ -15,3 +15,13 @@ Behaviors and Goals:-Shops for plants as gifts for special occasions.
 Looks for visually appealing and gift-ready plant arrangements.
 Values a website with clear product descriptions and gift packaging options.
 Prefers seasonal promotions or discounts for bulk gift purchases.
+
+### Username
+DIY Landscaper - Danielle
+Freelance graphic designer
+
+Behaviors and Goals:-Enjoys DIY landscaping projects for home improvement.
+Seeks a variety of plants, trees, and landscaping tools.
+Values online resources for project inspiration and planning.
+Prefers a website with a wide product range and project idea galleries.
+
