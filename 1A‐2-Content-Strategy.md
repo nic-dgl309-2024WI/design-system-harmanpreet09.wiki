@@ -1,4 +1,4 @@
 # Outback Nursery Site Redesign
 ## Business goals
 * Provide valuable and informative content on the website to educate customers about plant care, gardening tips, and the benefits of different trees and shrubs.
-* 
+*  Explore partnerships with local businesses, landscapers, or gardening organizations to expand the reach and offer complementary services.
