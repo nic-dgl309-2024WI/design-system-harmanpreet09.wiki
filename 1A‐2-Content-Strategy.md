@@ -41,3 +41,9 @@ Prefers easy navigation for quick access to educational content.
 2. Danielle, the freelance graphic designer and DIY landscaper, needs an easy way to find and buy a variety of plants and landscaping tools online. So that This ensures smooth execution of her landscaping projects with diverse product options and helpful project resources.
 
 3. Noah, the elementary school teacher, needs a way to quickly access kid-friendly gardening tips and plant care guides on a user-friendly website.so that he can seamlessly integrate educational content into classroom learning, fostering children's interest in nature and gardening with convenient resources.
+
+## Call to actions
+
+1.Discover Perfect Gifts Now
+2.
+
