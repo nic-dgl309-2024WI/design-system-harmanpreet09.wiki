@@ -89,12 +89,12 @@ In-depth Product Description
 Customer Reviews Section
 Displaying Related Products
 
-###Blog Page
+### Blog Page
 List of Informative Blog Posts
 Highlighting Most Popular Posts
 Encouraging a Call-to-Action to Subscribe to Our Blog
 
-Contact Page
+### Contact Page
 Easy-to-use Contact Form
 Map with Our Location
 Detailed Contact Information (Phone, Email)
