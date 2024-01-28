@@ -25,3 +25,13 @@ Seeks a variety of plants, trees, and landscaping tools.
 Values online resources for project inspiration and planning.
 Prefers a website with a wide product range and project idea galleries.
 
+### Username
+School Teacher and Nature Educator - Noah:
+Elementary school teacher
+
+Behaviors and Goals:-Incorporates plants into classroom learning.
+Seeks educational resources for teaching children about nature.
+Values a website with kid-friendly gardening tips and plant care guides.
+Prefers easy navigation for quick access to educational content.
+
+
