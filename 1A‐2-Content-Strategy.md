@@ -4,3 +4,4 @@
 *  Explore partnerships with local businesses, landscapers, or gardening organizations to expand the reach and offer complementary services.
 * Actively encourage and showcase customer reviews and testimonials on the website.
 * Integrate social media platforms seamlessly with the website to maximize exposure and engagement.
+* Create subscription packages that cater to different customer preferences and gardening needs.
