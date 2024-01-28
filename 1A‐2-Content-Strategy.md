@@ -36,3 +36,4 @@ Prefers easy navigation for quick access to educational content.
 
 ## Need Statement
 
+1.Grace, the event planner, needs a way to easily find and buy visually appealing plant arrangements for gifts. So that she can provide the service to client  with clear product descriptions, attractive packaging, and the benefit of seasonal promotions or bulk discounts.
