@@ -45,5 +45,5 @@ Prefers easy navigation for quick access to educational content.
 ## Call to actions
 
 1.Discover Perfect Gifts Now
-2.
+2.DIY with Ease!
 
