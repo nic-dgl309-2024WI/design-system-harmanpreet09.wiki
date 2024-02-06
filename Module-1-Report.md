@@ -2,7 +2,7 @@
 ##  Tasks
 * Intro to design System
 * Content Strategy
-* User
+* Site maps and user flow
 
 ##  Feedbacks
 * Grammar and typo error
