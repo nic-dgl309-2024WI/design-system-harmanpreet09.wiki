@@ -76,3 +76,5 @@
 15. BEM used consistently.
 
 # Reflection
+
+This enhance the website's accessibility, clarity, and maintainability. This involves selecting a more suitable color palette that meets Web AIM standards, choosing accessible fonts and clearly documenting their use, and refining the code structure for better readability and consistency. Also I want to learn more from this project.
