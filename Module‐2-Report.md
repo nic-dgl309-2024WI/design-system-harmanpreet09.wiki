@@ -46,3 +46,11 @@
 4. BEM does not used consistently.
 
 # Revisions
+
+1. Set the responsive navbar that was weried.
+
+2. Colour selected for the client.
+
+3. Neutral tones set for background.
+
+4.
