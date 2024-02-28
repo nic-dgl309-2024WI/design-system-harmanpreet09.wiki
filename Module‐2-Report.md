@@ -53,4 +53,26 @@
 
 3. Neutral tones set for background.
 
-4.
+5.Description for the add for uses of colour
+
+6. Text on top add.
+
+7. Typeface add for client that is appropriate.
+
+8. Body text accessibility create.
+
+9. Class name for each typeface add.
+
+10. Evident add for each font used.
+
+11. Add the utility class for each font displayed.
+
+12. Add the namespace for every class.
+
+13. Commenting add for Css rule set 
+
+14. Commented add for blocks in Html.
+
+15. BEM used consistently.
+
+# Reflection
