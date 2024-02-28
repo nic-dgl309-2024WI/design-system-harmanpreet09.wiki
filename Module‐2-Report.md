@@ -8,6 +8,7 @@
 
 # Feedbacks
 
+## For Colours 
 1. Identifier is now showing for the active page.
 
 2. In the mobile responsive my About me and Demo Site links shown but not in proper way it was weird somehow.
@@ -23,3 +24,5 @@
 7. Color Combination is not correct.
 
 8.Text on top of the background not visible that much.
+
+## For Typography
