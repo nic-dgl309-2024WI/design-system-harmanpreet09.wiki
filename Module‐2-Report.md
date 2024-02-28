@@ -23,11 +23,11 @@
 
 7. Color Combination is not correct.
 
-8.Text on top of the background not visible that much.
+8. Text on top of the background not visible that much.
 
 ## For Typography
 
-1.Body text typeface is not accessible
+1. Body text typeface is not accessible
 
 2. Class name for each font is not mentioned
 
@@ -37,7 +37,7 @@
 
 ## For Code
 
-1.Namespacing does not use frequently
+1. Namespacing does not use frequently
 
 2. Css rule set comment not describe
 
