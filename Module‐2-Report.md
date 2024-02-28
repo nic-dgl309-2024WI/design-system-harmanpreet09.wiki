@@ -26,3 +26,21 @@
 8.Text on top of the background not visible that much.
 
 ## For Typography
+
+1.Body text typeface is not accessible
+
+2. Class name for each font is not mentioned
+
+3. No description is given which is used for 
+
+4. No utility class describe
+
+## For Code
+
+1.Namespacing does not use frequently
+
+2. Css rule set comment not describe
+
+3. Content blocks does not commented properly in html 
+
+4. BEM does not used consistently.
