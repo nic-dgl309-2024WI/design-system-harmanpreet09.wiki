@@ -5,3 +5,21 @@
 1.Colors:- Select the colors that for the website that to be get pass by the Web aim 
 
 2.Typography:-  Select the fonts for the website To be used for body and paragraphs.
+
+# Feedbacks
+
+1. Identifier is now showing for the active page.
+
+2. In the mobile responsive my About me and Demo Site links shown but not in proper way it was weird somehow.
+
+3. Color Selection for the Client is not appropriate.
+
+4. Neutral tones are less.
+
+5. Multiple class name for the text and background are not there
+
+6. Not that much understanding depicts from the description
+
+7. Color Combination is not correct.
+
+8.Text on top of the background not visible that much.
