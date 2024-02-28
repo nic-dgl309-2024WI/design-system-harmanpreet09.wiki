@@ -53,7 +53,7 @@
 
 3. Neutral tones set for background.
 
-5.Description for the add for uses of colour
+5. Description for the add for uses of colour
 
 6. Text on top add.
 
