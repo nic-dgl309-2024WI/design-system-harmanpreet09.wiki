@@ -26,7 +26,7 @@
 
 # Revisions
 
-1.Set the styling for the table and content.
+1. Set the styling for the table and content.
 
 2. Remove the duplicate class name and add the contrast ratio to that
 
