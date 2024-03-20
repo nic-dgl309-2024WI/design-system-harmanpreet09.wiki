@@ -43,3 +43,5 @@
 8. Information regarding delivery add.
 
 9. Products section created from the scratch.
+
+# Reflection
