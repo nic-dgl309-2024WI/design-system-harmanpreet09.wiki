@@ -45,3 +45,5 @@
 9. Products section created from the scratch.
 
 # Reflection
+
+Overall, I learnt the how to use the classes for spacing and layout . Also how to make the good wireframes with the proper structure following . It was good learning in this module.  
