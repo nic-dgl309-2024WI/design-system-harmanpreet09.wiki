@@ -22,3 +22,7 @@ Brand Consistency:
 
 Issue: There might be inconsistencies in the styling and functionality of buttons, links, and decorative elements. The website might use varying fonts, colors, or element sizes that do not align with the brand's design system.
 Fix: Review the entire page to ensure consistent use of the design system, check the CSS for any overrides or conflicts, and make sure interactive elements have a consistent look and feel.
+
+# Validations Html and css 
+
+## Error in html 
