@@ -24,5 +24,7 @@ Issue: There might be inconsistencies in the styling and functionality of button
 Fix: Review the entire page to ensure consistent use of the design system, check the CSS for any overrides or conflicts, and make sure interactive elements have a consistent look and feel.
 
 # Validations Html and css 
+![html validator](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/f285c163-aa72-4a32-a503-ec7c4fdece95)
+
 
 ## Error in html 
