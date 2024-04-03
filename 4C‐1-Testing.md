@@ -30,3 +30,6 @@ Fix: Review the entire page to ensure consistent use of the design system, check
 ## Corrected Error in html 
 
 ![corrected html](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/1ac2e47d-2abb-4e45-babb-0cfbf6028596)
+
+## Css validation
+![css validation capestone](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/b082a135-7a28-4c22-89a3-b071dc4cba83)
