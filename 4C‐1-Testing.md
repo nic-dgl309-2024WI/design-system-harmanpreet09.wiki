@@ -36,3 +36,7 @@ Fix: Review the entire page to ensure consistent use of the design system, check
 
 # Quality Assaruance
 ![Quality assaurance](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/4dc91393-8c31-4ef4-98d2-893dd3a77147)
+
+# Acessibility
+
+![Accessibility](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/304440e3-68cf-46ad-aa77-f2f13d38a4f7)
