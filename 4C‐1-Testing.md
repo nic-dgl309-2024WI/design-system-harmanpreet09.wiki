@@ -1,2 +1,22 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing 
+
+Navigation
+Issue: Some links or buttons might not lead to the correct destinations or might not be clickable at all.
+Fix: Use the W3C Link Checker to identify broken or incorrect links and fix them by correcting the href attributes in your HTML.
+Functionality
+Issue: Forms might not submit properly, modals might not close, or hover states might not work consistently across different browsers or devices.
+Fix: Test all interactive elements across different browsers and devices, ensure JavaScript is error-free and compatible, and correct any HTML or CSS that may be causing issues.
+Content
+Typos:
+
+Issue: There may be spelling errors or grammatical mistakes.
+Fix: Proofread all text content and use tools like Grammarly to detect and correct errors.
+Images:
+
+Issue: Images might be misplaced, fail to load, or have incorrect alt attributes.
+Fix: Validate the placement of images in the design layout, ensure the image paths are correct, and provide descriptive alt text for accessibility.
+Brand Consistency:
+
+Issue: There might be inconsistencies in the styling and functionality of buttons, links, and decorative elements. The website might use varying fonts, colors, or element sizes that do not align with the brand's design system.
+Fix: Review the entire page to ensure consistent use of the design system, check the CSS for any overrides or conflicts, and make sure interactive elements have a consistent look and feel.
