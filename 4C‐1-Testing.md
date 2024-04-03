@@ -33,3 +33,6 @@ Fix: Review the entire page to ensure consistent use of the design system, check
 
 ## Css validation
 ![css validation capestone](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/b082a135-7a28-4c22-89a3-b071dc4cba83)
+
+# Quality Assaruance
+![Quality assaurance](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/assets/122574728/4dc91393-8c31-4ef4-98d2-893dd3a77147)
