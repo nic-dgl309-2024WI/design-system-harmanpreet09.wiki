@@ -45,3 +45,6 @@ To design the whole outback nursery website
 
 Overall, through out the project i have learnt lots of thing basically how to use the bem consistently through out the project and how to make the proper spacing of the content
 
+# Bonus work
+
+Set all the pages of width consistent .Moreover, set all the pages of content.
