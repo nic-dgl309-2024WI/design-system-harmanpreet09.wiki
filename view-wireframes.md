@@ -1,1 +1,1 @@
-view wireframe
+[view wireframe](https://github.com/nic-dgl309-2024WI/design-system-harmanpreet09/blob/main/Harman%20Preet.pdf)
