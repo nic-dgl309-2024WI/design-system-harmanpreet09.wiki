@@ -33,11 +33,15 @@ To design the whole outback nursery website
 
 1.Set the bem naming conventions 
 
-2. Change the classes for the sections that was not generic
+2.Change the classes for the sections that was not generic
 
 3.Fix the heading of testimonials
 
 4.Fix the line height of all the texts
 
 5.Set the spacing of the cards in mobile version
+
+# Reflection
+
+Overall, through out the project i have learnt lots of thing basically how to use the bem consistently through out the project and how to make the proper spacing of the content
 
